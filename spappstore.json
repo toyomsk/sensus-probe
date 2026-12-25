@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Probe Rust repo",
+  "apps": [
+    {
+      "id": "0x000000E1",
+      "name": "Probe",
+      "version": "0.2.0-beta",
+      "versionCode": 2,
+      "summary": "Probe v2: car test set (system report, OBD read-only)",
+      "author": "aerowave",
+      "url": "packages/0x000000E1-0.2.0-beta.zip",
+      "size": 1117231,
+      "sha256": "a144107b708d4e769a6005ff6bde19f6bc433aab85afc028d7821026bf4ea9e1",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
