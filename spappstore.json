@@ -5,15 +5,27 @@
     {
       "id": "0x000000E1",
       "name": "Probe",
-      "version": "0.2.0-beta",
-      "versionCode": 2,
+      "version": "0.2.2-beta",
+      "versionCode": 4,
       "summary": "Probe v2: car test set (system report, OBD read-only)",
       "author": "aerowave",
-      "url": "packages/0x000000E1-0.2.0-beta.zip",
-      "size": 1117231,
-      "sha256": "a144107b708d4e769a6005ff6bde19f6bc433aab85afc028d7821026bf4ea9e1",
+      "url": "packages/0x000000E1-0.2.2-beta.zip",
+      "size": 1125596,
+      "sha256": "b250169cefc53bfcad9858934c2086077c8f9354a04d4eaecd29eb1d40b1fded",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.2.0-beta",
+          "versionCode": 2,
+          "url": "packages/0x000000E1-0.2.0-beta.zip",
+          "size": 1117231,
+          "sha256": "a144107b708d4e769a6005ff6bde19f6bc433aab85afc028d7821026bf4ea9e1",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     }
   ]
