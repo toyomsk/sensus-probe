@@ -3,19 +3,84 @@
   "name": "sensus-probe",
   "apps": [
     {
-      "id": "0x000000E1",
-      "name": "Probe",
-      "version": "0.2.3-beta",
-      "versionCode": 5,
-      "summary": "Probe v2: CarPlay dump added (windows and shell modules to the stick)",
-      "author": "aerowave",
-      "url": "packages/0x000000E1-0.2.3-beta.zip",
-      "size": 1131614,
-      "sha256": "3064fc89218729c44a0ef4b1144349b3c4a3ebdd4b9f14d5ee52899a18863ec5",
+      "id": "0x000000D4",
+      "name": "IHU eMMC Dump",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "by elliotnash. Read-only full-image dump of the DSK0 eMMC to a USB stick, 1 GiB parts with CRC32. Resumable.",
+      "author": "elliotnash",
+      "url": "packages/0x000000D4-0.1.0.vbf",
+      "size": 65850,
+      "sha256": "379091ea08d66aa38d74c16227011c0eea46941c5a0e77d433f34cfc221f9112",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": []
+    },
+    {
+      "id": "0x000000E3",
+      "name": "IHU HDD Dump",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "summary": "Read-only DSK2 HDD dump; partitions of 1 GiB+ (MAP_DATA) skipped by default, partition table and holes in manifest.txt",
+      "author": "ihu-probe",
+      "url": "packages/0x000000E3-0.1.1.zip",
+      "size": 50325,
+      "sha256": "34cb4f9e4634724d29dfa4b4aa947739805d9a12a6d7c944b552719f66b2c2c5",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000E3-0.1.0.zip",
+          "size": 47646,
+          "sha256": "699bb9bd02723daf264bb16c1f537c677039dac977743cb43b47c09cf924f78b",
+          "ihu": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0x000000E4",
+      "name": "IHU NOR Dump",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Read-only NOR-flash dump with a full storage-device report",
+      "author": "ihu-probe",
+      "url": "packages/0x000000E4-0.1.0.zip",
+      "size": 36569,
+      "sha256": "f6f9763ca37685b3a89c15d80e8b32512619fc92d21d2f6c3532432a80a30ba5",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x000000E1",
+      "name": "Probe",
+      "version": "0.2.4-beta",
+      "versionCode": 6,
+      "summary": "Probe v2: full-screen tile (EnableMaximizedTile) added",
+      "author": "aerowave",
+      "url": "packages/0x000000E1-0.2.4-beta.zip",
+      "size": 1131625,
+      "sha256": "c9ed0c63768ca01b355c92a95018bc676cd05feaf7f4507be9942b3225d5d336",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.2.3-beta",
+          "versionCode": 5,
+          "url": "packages/0x000000E1-0.2.3-beta.zip",
+          "size": 1131614,
+          "sha256": "3064fc89218729c44a0ef4b1144349b3c4a3ebdd4b9f14d5ee52899a18863ec5",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.2.2-beta",
           "versionCode": 4,
@@ -47,36 +112,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "0x000000D4",
-      "name": "IHU eMMC Dump",
-      "version": "0.1.0",
-      "versionCode": 1,
-      "summary": "by elliotnash. Read-only full-image dump of the DSK0 eMMC to a USB stick, 1 GiB parts with CRC32. Resumable.",
-      "author": "elliotnash",
-      "url": "packages/0x000000D4-0.1.0.vbf",
-      "size": 65850,
-      "sha256": "379091ea08d66aa38d74c16227011c0eea46941c5a0e77d433f34cfc221f9112",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": []
-    },
-    {
-      "id": "0x000000E3",
-      "name": "IHU HDD Dump",
-      "version": "0.1.0",
-      "versionCode": 1,
-      "summary": "by ihu-probe, a DSK2 variant of elliotnash/ihu-emmc-dump. Read-only full-image dump of the DSK2 HDD to a USB stick, 1 GiB parts with CRC32. Never run on a car yet.",
-      "author": "ihu-probe",
-      "url": "packages/0x000000E3-0.1.0.zip",
-      "size": 47646,
-      "sha256": "699bb9bd02723daf264bb16c1f537c677039dac977743cb43b47c09cf924f78b",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": []
     }
   ]
 }
