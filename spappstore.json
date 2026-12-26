@@ -22,11 +22,11 @@
       "name": "IHU HDD Dump",
       "version": "0.1.2",
       "versionCode": 3,
-      "summary": "DSK2 HDD dump; partitions of 1 GiB+ skipped by default with a FAT catalog (trees, boot sectors, first 2 MiB) of everything skipped",
+      "summary": "DSK2 HDD dump; skipped partitions get a smart selective dump: full-tree catalog with verdicts + interesting files (exe/dll/nk/cab/keys/configs/small unknowns, 512 MiB budget, priorities)",
       "author": "ihu-probe",
       "url": "packages/0x000000E3-0.1.2.zip",
-      "size": 54825,
-      "sha256": "e73ba180595cca9e1e3dd59baada168a8dbe76f351a9551e8791f5ec7430962a",
+      "size": 58311,
+      "sha256": "3624afa29800bbf34f07f5136467ca4561813df365ca0698ec57e66464cdb989",
       "ihu": [
         "3.2"
       ],
