@@ -11,11 +11,18 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
   a read-only full-image dump of the DSK0 eMMC to a USB stick as 1 GiB parts with a CRC manifest.
   Redistributed here unchanged from the author's repository; all credit is his.
 - **IHU HDD Dump** (0x000000E3, by ihu-probe) — our [DSK2 variant](https://github.com/toyomsk/ihu-probe)
-  of elliotnash's tool: dumps the DSK2 HDD instead of the eMMC. **Never run on a real car yet** — the DSK2
-  read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per read and backs off on its own),
-  and it does not check the stick's free space.
+  of elliotnash's tool: dumps the DSK2 HDD instead of the eMMC. 0.1.1 excludes map data by default: the MBR
+  is parsed, partitions of 1 GiB and more (on a 3.2 that is MAP_DATA, ~4.8 GB) are not read at all, and
+  `manifest.txt` carries the partition table, the holes and a compact→LBA map for reassembly. **Never run
+  on a real car yet** — the DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per
+  read and backs off on its own), and it does not check the stick's free space.
+- **IHU NOR Dump** (0x000000E4, by ihu-probe) — read-only NOR-flash dumper for a 3.2: scans the Storage
+  Manager (every store listed into `manifest.txt`), dumps NOR candidates (flash profile/name or a small
+  store, ≤16 MiB cap; the 3.0 NOR is 8 MiB) and probes the unreadable 16384-sector head of DSK0.
+  **Never run on a real car yet** — whether a 3.2 shows its NOR as a store at all is exactly what this
+  first run is meant to find out; "not found" with the manifest is a valid, useful result.
 
-**Probe 0.2.3 has run in a PC simulator only; the dumpers have never touched a car. Use everything at your
+**Probe 0.2.4, IHU NOR Dump and IHU HDD Dump 0.1.1 have run in a PC simulator only; the dumpers have never touched a car. Use everything at your
 own risk.** Not affiliated with Volvo.
 
 ## Install
