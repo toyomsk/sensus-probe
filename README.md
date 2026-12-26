@@ -13,9 +13,14 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
 - **IHU HDD Dump** (0x000000E3, by ihu-probe) — our [DSK2 variant](https://github.com/toyomsk/ihu-probe)
   of elliotnash's tool: dumps the DSK2 HDD instead of the eMMC. 0.1.1 excludes map data by default: the MBR
   is parsed, partitions of 1 GiB and more (on a 3.2 that is MAP_DATA, ~4.8 GB) are not read at all, and
-  `manifest.txt` carries the partition table, the holes and a compact→LBA map for reassembly. **Never run
-  on a real car yet** — the DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per
-  read and backs off on its own), and it does not check the stick's free space.
+  `manifest.txt` carries the partition table, the holes and a compact→LBA map for reassembly. 0.1.2 turns the
+  catalog into a **smart selective dump** so one visit is enough: each skipped partition (and each logical
+  volume of a skipped extended one) gets its whole FAT tree cataloged with a verdict per file, and the
+  interesting files come home into `catalog\part<N>\files\` — exe/dll/nk/bin/cab/cert-keys first, then
+  ini/xml configs, then zip/jar, fonts, small audio and small unknowns; map data (PSF) and large unknowns
+  are only listed. Budget 512 MiB total, 50 MiB per file (app.conf). **Never run on a real car yet** — the
+  DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per read and backs off on its
+  own), and it does not check the stick's free space.
 - **IHU NOR Dump** (0x000000E4, by ihu-probe) — read-only NOR-flash dumper for a 3.2. 0.1.0 ran on the
   car: no NOR-like store exists, so 0.2.0 hunts the way the 3.0 reader (sls13n's nor-reader.dll) does —
   physical windows through VirtualCopy fingerprinted with the reader's own checks (magic 0xCEB10000,
@@ -23,7 +28,7 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
   `manifest.txt`; the readable head of DSK0 (first 16384 sectors) is still captured. **The physical scan
   has not met a real 3.2 yet**; "not found" with the full probe report is a valid, useful result.
 
-**Probe 0.2.4, IHU NOR Dump and IHU HDD Dump 0.1.1 have run in a PC simulator only; the dumpers have never touched a car. Use everything at your
+**Probe 0.2.4, IHU NOR Dump and IHU HDD Dump 0.1.2 have run in a PC simulator only; the dumpers have never touched a car. Use everything at your
 own risk.** Not affiliated with Volvo.
 
 ## Install
