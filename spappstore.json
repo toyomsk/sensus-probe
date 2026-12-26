@@ -25,8 +25,8 @@
       "summary": "DSK2 HDD dump; catalog.txt written before the file dumps with results appended; survives unreadable sectors (LIST TRUNCATED / SOME ENTRIES UNREADABLE surfaced)",
       "author": "ihu-probe",
       "url": "packages/0x000000E3-0.1.4.zip",
-      "size": 60074,
-      "sha256": "27021e390ac814353dc8ae5f38f7de63b0862aa57c80e1b7b677ff509dff1fdd",
+      "size": 60114,
+      "sha256": "dd86b4a773165c4fc67b1a81c2259b62c6c8df19ed9cbc45d141af05d9e215f8",
       "ihu": [
         "3.2"
       ],
@@ -81,8 +81,8 @@
       "summary": "NOR via the DRF driver (DRF1:/DRF2:, seek+ReadFile; IOCTL fallback only function 0x912), per-device verdicts (ok/partial/failed/not-present), registry dump and DSK0-head probe; 1 MiB parts with CRC32",
       "author": "ihu-probe",
       "url": "packages/0x000000E4-0.2.2.zip",
-      "size": 44322,
-      "sha256": "2b415a988ae71d005338e06d928bea5bbd5d60285e6b8c13a3001b1a047721a2",
+      "size": 45031,
+      "sha256": "0df3ef85a355304b9e4330c565da8fa8fa50fd02207fb496e4a6607f3952b0e4",
       "ihu": [
         "3.2"
       ],
