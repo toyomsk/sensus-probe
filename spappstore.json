@@ -20,17 +20,27 @@
     {
       "id": "0x000000E3",
       "name": "IHU HDD Dump",
-      "version": "0.1.3",
-      "versionCode": 4,
-      "summary": "DSK2 HDD dump; skipped partitions get a smart selective dump (full-tree catalog + interesting files, 512 MiB budget); survives unreadable sectors with a full catalog.log",
+      "version": "0.1.4",
+      "versionCode": 5,
+      "summary": "DSK2 HDD dump; smart selective dump of skipped partitions, survives unreadable sectors with full catalog.log",
       "author": "ihu-probe",
-      "url": "packages/0x000000E3-0.1.3.zip",
-      "size": 58897,
-      "sha256": "3a5218c8bfd79081afa33bd8dc53c26fb32812ae27f9f9ff484b6dc23c9df16d",
+      "url": "packages/0x000000E3-0.1.4.zip",
+      "size": 59617,
+      "sha256": "0fed9c275b51e469d4d2ea0f5b345b2e4af87b3ec3c8c537a4c79f715c9a794e",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.3",
+          "versionCode": 4,
+          "url": "packages/0x000000E3-0.1.3.zip",
+          "size": 58897,
+          "sha256": "3a5218c8bfd79081afa33bd8dc53c26fb32812ae27f9f9ff484b6dc23c9df16d",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.2",
           "versionCode": 3,
@@ -66,17 +76,27 @@
     {
       "id": "0x000000E4",
       "name": "IHU NOR Dump",
-      "version": "0.2.1",
-      "versionCode": 3,
-      "summary": "NOR dump via the DRF driver (IOCTL 0x226448 family, visit-3 protocol), plus a Storage Manager scan, DRF registry dump and the DSK0-head probe; 1 MiB parts with CRC32",
+      "version": "0.2.2",
+      "versionCode": 4,
+      "summary": "NOR via the DRF driver (DRF1:/DRF2:, seek+ReadFile; IOCTL fallback only function 0x912), registry dump and DSK0-head probe; 1 MiB parts with CRC32",
       "author": "ihu-probe",
-      "url": "packages/0x000000E4-0.2.1.zip",
-      "size": 41053,
-      "sha256": "6086c6b42f49db22491f8223da98907b5966914d989ea4e75aee5986c1bb0b99",
+      "url": "packages/0x000000E4-0.2.2.zip",
+      "size": 42943,
+      "sha256": "e5d0f4e7513e2fac8ab6492ef5c49835cd0ea29dec9e2a86a903532e58c0e0ec",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.1",
+          "versionCode": 3,
+          "url": "packages/0x000000E4-0.2.1.zip",
+          "size": 41053,
+          "sha256": "6086c6b42f49db22491f8223da98907b5966914d989ea4e75aee5986c1bb0b99",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.2.0",
           "versionCode": 2,
