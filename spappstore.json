@@ -22,11 +22,11 @@
       "name": "IHU HDD Dump",
       "version": "0.1.4",
       "versionCode": 5,
-      "summary": "DSK2 HDD dump; smart selective dump of skipped partitions, survives unreadable sectors with full catalog.log",
+      "summary": "DSK2 HDD dump; catalog.txt written before the file dumps with results appended; survives unreadable sectors (LIST TRUNCATED / SOME ENTRIES UNREADABLE surfaced)",
       "author": "ihu-probe",
       "url": "packages/0x000000E3-0.1.4.zip",
-      "size": 59617,
-      "sha256": "0fed9c275b51e469d4d2ea0f5b345b2e4af87b3ec3c8c537a4c79f715c9a794e",
+      "size": 60074,
+      "sha256": "27021e390ac814353dc8ae5f38f7de63b0862aa57c80e1b7b677ff509dff1fdd",
       "ihu": [
         "3.2"
       ],
@@ -78,11 +78,11 @@
       "name": "IHU NOR Dump",
       "version": "0.2.2",
       "versionCode": 4,
-      "summary": "NOR via the DRF driver (DRF1:/DRF2:, seek+ReadFile; IOCTL fallback only function 0x912), registry dump and DSK0-head probe; 1 MiB parts with CRC32",
+      "summary": "NOR via the DRF driver (DRF1:/DRF2:, seek+ReadFile; IOCTL fallback only function 0x912), per-device verdicts (ok/partial/failed/not-present), registry dump and DSK0-head probe; 1 MiB parts with CRC32",
       "author": "ihu-probe",
       "url": "packages/0x000000E4-0.2.2.zip",
-      "size": 42943,
-      "sha256": "e5d0f4e7513e2fac8ab6492ef5c49835cd0ea29dec9e2a86a903532e58c0e0ec",
+      "size": 44322,
+      "sha256": "2b415a988ae71d005338e06d928bea5bbd5d60285e6b8c13a3001b1a047721a2",
       "ihu": [
         "3.2"
       ],
