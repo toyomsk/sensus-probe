@@ -66,17 +66,27 @@
     {
       "id": "0x000000E4",
       "name": "IHU NOR Dump",
-      "version": "0.2.0",
-      "versionCode": 2,
-      "summary": "NOR dump via physical windows (VirtualCopy, the 3.0 reader fingerprint), Storage Manager scan and DSK0-head probe",
+      "version": "0.2.1",
+      "versionCode": 3,
+      "summary": "NOR dump via the DRF driver (IOCTL 0x226448 family, visit-3 protocol), plus a Storage Manager scan, DRF registry dump and the DSK0-head probe; 1 MiB parts with CRC32",
       "author": "ihu-probe",
-      "url": "packages/0x000000E4-0.2.0.zip",
-      "size": 38160,
-      "sha256": "3391773da35d4cd3b283a052bd135b0b20d4b3cf82a86ce941c0e6509652dfc4",
+      "url": "packages/0x000000E4-0.2.1.zip",
+      "size": 41053,
+      "sha256": "6086c6b42f49db22491f8223da98907b5966914d989ea4e75aee5986c1bb0b99",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.0",
+          "versionCode": 2,
+          "url": "packages/0x000000E4-0.2.0.zip",
+          "size": 38160,
+          "sha256": "3391773da35d4cd3b283a052bd135b0b20d4b3cf82a86ce941c0e6509652dfc4",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.0",
           "versionCode": 1,
