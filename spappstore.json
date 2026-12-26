@@ -1,21 +1,41 @@
 {
   "format": 1,
-  "name": "Probe Rust repo",
+  "name": "sensus-probe",
   "apps": [
     {
       "id": "0x000000E1",
       "name": "Probe",
-      "version": "0.2.2-beta",
-      "versionCode": 4,
-      "summary": "Probe v2: car test set (system report, OBD read-only)",
+      "version": "0.2.3-beta",
+      "versionCode": 5,
+      "summary": "Probe v2: CarPlay dump added (windows and shell modules to the stick)",
       "author": "aerowave",
-      "url": "packages/0x000000E1-0.2.2-beta.zip",
-      "size": 1125596,
-      "sha256": "b250169cefc53bfcad9858934c2086077c8f9354a04d4eaecd29eb1d40b1fded",
+      "url": "packages/0x000000E1-0.2.3-beta.zip",
+      "size": 1131614,
+      "sha256": "3064fc89218729c44a0ef4b1144349b3c4a3ebdd4b9f14d5ee52899a18863ec5",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.2-beta",
+          "versionCode": 4,
+          "url": "packages/0x000000E1-0.2.2-beta.zip",
+          "size": 1125596,
+          "sha256": "b250169cefc53bfcad9858934c2086077c8f9354a04d4eaecd29eb1d40b1fded",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.2.1-beta",
+          "versionCode": 3,
+          "url": "packages/0x000000E1-0.2.1-beta.zip",
+          "size": 1118061,
+          "sha256": "2628a6dd4f3e5ccb66128136529e510e10d726cadbc574c3dd3ea927861f5718",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.2.0-beta",
           "versionCode": 2,
@@ -27,6 +47,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "0x000000D4",
+      "name": "IHU eMMC Dump",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "by elliotnash. Read-only full-image dump of the DSK0 eMMC to a USB stick, 1 GiB parts with CRC32. Resumable.",
+      "author": "elliotnash",
+      "url": "packages/0x000000D4-0.1.0.vbf",
+      "size": 65850,
+      "sha256": "379091ea08d66aa38d74c16227011c0eea46941c5a0e77d433f34cfc221f9112",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": []
+    },
+    {
+      "id": "0x000000E3",
+      "name": "IHU HDD Dump",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "by ihu-probe, a DSK2 variant of elliotnash/ihu-emmc-dump. Read-only full-image dump of the DSK2 HDD to a USB stick, 1 GiB parts with CRC32. Never run on a car yet.",
+      "author": "ihu-probe",
+      "url": "packages/0x000000E3-0.1.0.zip",
+      "size": 47646,
+      "sha256": "699bb9bd02723daf264bb16c1f537c677039dac977743cb43b47c09cf924f78b",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": []
     }
   ]
 }
