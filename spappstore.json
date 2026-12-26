@@ -46,15 +46,27 @@
     {
       "id": "0x000000E4",
       "name": "IHU NOR Dump",
-      "version": "0.1.0",
-      "versionCode": 1,
-      "summary": "Read-only NOR-flash dump with a full storage-device report",
+      "version": "0.2.0",
+      "versionCode": 2,
+      "summary": "NOR dump via physical windows (VirtualCopy, the 3.0 reader fingerprint), Storage Manager scan and DSK0-head probe",
       "author": "ihu-probe",
-      "url": "packages/0x000000E4-0.1.0.zip",
-      "size": 36569,
-      "sha256": "f6f9763ca37685b3a89c15d80e8b32512619fc92d21d2f6c3532432a80a30ba5",
+      "url": "packages/0x000000E4-0.2.0.zip",
+      "size": 38160,
+      "sha256": "3391773da35d4cd3b283a052bd135b0b20d4b3cf82a86ce941c0e6509652dfc4",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000E4-0.1.0.zip",
+          "size": 36569,
+          "sha256": "f6f9763ca37685b3a89c15d80e8b32512619fc92d21d2f6c3532432a80a30ba5",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {

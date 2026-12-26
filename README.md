@@ -16,11 +16,12 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
   `manifest.txt` carries the partition table, the holes and a compact→LBA map for reassembly. **Never run
   on a real car yet** — the DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per
   read and backs off on its own), and it does not check the stick's free space.
-- **IHU NOR Dump** (0x000000E4, by ihu-probe) — read-only NOR-flash dumper for a 3.2: scans the Storage
-  Manager (every store listed into `manifest.txt`), dumps NOR candidates (flash profile/name or a small
-  store, ≤16 MiB cap; the 3.0 NOR is 8 MiB) and probes the unreadable 16384-sector head of DSK0.
-  **Never run on a real car yet** — whether a 3.2 shows its NOR as a store at all is exactly what this
-  first run is meant to find out; "not found" with the manifest is a valid, useful result.
+- **IHU NOR Dump** (0x000000E4, by ihu-probe) — read-only NOR-flash dumper for a 3.2. 0.1.0 ran on the
+  car: no NOR-like store exists, so 0.2.0 hunts the way the 3.0 reader (sls13n's nor-reader.dll) does —
+  physical windows through VirtualCopy fingerprinted with the reader's own checks (magic 0xCEB10000,
+  FNV-1a, 8 MiB/0x80 blocks), the `Drivers\BuiltIn\DRF` registry key if present, every probe written to
+  `manifest.txt`; the readable head of DSK0 (first 16384 sectors) is still captured. **The physical scan
+  has not met a real 3.2 yet**; "not found" with the full probe report is a valid, useful result.
 
 **Probe 0.2.4, IHU NOR Dump and IHU HDD Dump 0.1.1 have run in a PC simulator only; the dumpers have never touched a car. Use everything at your
 own risk.** Not affiliated with Volvo.
