@@ -13,9 +13,12 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
 - **IHU HDD Dump** (0x000000E3, by ihu-probe) — our [DSK2 variant](https://github.com/toyomsk/ihu-probe)
   of elliotnash's tool: dumps the DSK2 HDD instead of the eMMC. 0.1.1 excludes map data by default: the MBR
   is parsed, partitions of 1 GiB and more (on a 3.2 that is MAP_DATA, ~4.8 GB) are not read at all, and
-  `manifest.txt` carries the partition table, the holes and a compact→LBA map for reassembly. **Never run
-  on a real car yet** — the DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per
-  read and backs off on its own), and it does not check the stick's free space.
+  `manifest.txt` carries the partition table, the holes and a compact→LBA map for reassembly. 0.1.2 adds a
+  **catalog** of everything skipped: each skipped partition (and each logical volume of a skipped extended
+  one) gets its boot sector, the first 2 MiB and a two-level FAT directory tree with sizes into
+  `catalog\part<N>\`, so a repeat dump never has to pull the map data just to check what else lives there.
+  **Never run on a real car yet** — the DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1
+  sectors per read and backs off on its own), and it does not check the stick's free space.
 - **IHU NOR Dump** (0x000000E4, by ihu-probe) — read-only NOR-flash dumper for a 3.2: scans the Storage
   Manager (every store listed into `manifest.txt`), dumps NOR candidates (flash profile/name or a small
   store, ≤16 MiB cap; the 3.0 NOR is 8 MiB) and probes the unreadable 16384-sector head of DSK0.
