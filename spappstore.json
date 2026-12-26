@@ -20,17 +20,27 @@
     {
       "id": "0x000000E3",
       "name": "IHU HDD Dump",
-      "version": "0.1.2",
-      "versionCode": 3,
-      "summary": "DSK2 HDD dump; skipped partitions get a smart selective dump: full-tree catalog with verdicts + interesting files (exe/dll/nk/cab/keys/configs/small unknowns, 512 MiB budget, priorities)",
+      "version": "0.1.3",
+      "versionCode": 4,
+      "summary": "DSK2 HDD dump; skipped partitions get a smart selective dump (full-tree catalog + interesting files, 512 MiB budget); survives unreadable sectors with a full catalog.log",
       "author": "ihu-probe",
-      "url": "packages/0x000000E3-0.1.2.zip",
-      "size": 58311,
-      "sha256": "3624afa29800bbf34f07f5136467ca4561813df365ca0698ec57e66464cdb989",
+      "url": "packages/0x000000E3-0.1.3.zip",
+      "size": 58897,
+      "sha256": "3a5218c8bfd79081afa33bd8dc53c26fb32812ae27f9f9ff484b6dc23c9df16d",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "versionCode": 3,
+          "url": "packages/0x000000E3-0.1.2.zip",
+          "size": 58311,
+          "sha256": "3624afa29800bbf34f07f5136467ca4561813df365ca0698ec57e66464cdb989",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1",
           "versionCode": 2,
