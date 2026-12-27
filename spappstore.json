@@ -3,6 +3,20 @@
   "name": "sensus-probe",
   "apps": [
     {
+      "id": "0x000000E6",
+      "name": "CarPlay Wide",
+      "version": "0.14.0-alpha",
+      "versionCode": 23,
+      "summary": "SensusCarPlay by klusekP, renamed. Own CarPlay receiver with a second screen. Based on LIVI.",
+      "author": "aerowave",
+      "url": "packages/0x000000E6-0.14.0-alpha.zip",
+      "size": 270436,
+      "sha256": "95084af1d5ed7e3c1ba1771d2bc4b78a343896da7ede693b38d9e004c1fa83c3",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000D4",
       "name": "IHU eMMC Dump",
       "version": "0.1.0",
