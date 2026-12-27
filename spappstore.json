@@ -76,13 +76,13 @@
     {
       "id": "0x000000E4",
       "name": "IHU NOR Dump",
-      "version": "0.2.4",
-      "versionCode": 7,
-      "summary": "Read-only NOR dump: reads probed BEYOND the reported size (a second NOR region, the kernel, may hide there); DRF0..9/DRFA/DRFB/DRFS/NRP0..9/FLASHP/NOR/STRATA + every BuiltIn Prefix!=DSK device via seek+ReadFile and the 3.0 block IOCTLs; driver-class probe; boot button with the same beyond probe. Changes nothing on the car.",
+      "version": "0.2.5",
+      "versionCode": 8,
+      "summary": "Read-only NOR/Boot dumper for Sensus IHU 3.2. 0.2.5: Dump NOR uses the car-proven 0.2.2 path only; risky probes moved behind a separate \"Deep probe\" button (may reboot the unit); every risky call writes an OP-marker to the stick before it runs, so any crash leaves an exact trace.",
       "author": "ihu-probe",
-      "url": "packages/0x000000E4-0.2.4.zip",
-      "size": 55897,
-      "sha256": "6fa0d20ce4bf2aadcc47ea4b8716572e8647b743aded0989e98274d4820f5cc7",
+      "url": "packages/0x000000E4-0.2.5.zip",
+      "size": 61529,
+      "sha256": "7ebfde69845f4208c43213add05011a6251db3f8782f4b68f61a9caf632d434b",
       "ihu": [
         "3.2"
       ],
@@ -133,6 +133,16 @@
           "url": "packages/0x000000E4-0.2.3.zip",
           "size": 51518,
           "sha256": "28ff33e5b5d62ef8e0424c6d62d7ba6962dcf9f2091885a8b88b31539201ce78",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.2.4",
+          "versionCode": 7,
+          "url": "packages/0x000000E4-0.2.4.zip",
+          "size": 55897,
+          "sha256": "6fa0d20ce4bf2aadcc47ea4b8716572e8647b743aded0989e98274d4820f5cc7",
           "ihu": [
             "3.2"
           ]
