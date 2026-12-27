@@ -4,6 +4,9 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
 
 ## Apps
 
+- **CarPlay Wide** (0x000000E6) — [SensusCarPlay](https://github.com/klusekP/SensusCarPlay-Source) by klusekP
+  (GPL-3.0, based on LIVI), renamed, no new features: an own CarPlay receiver, full centre screen and a map on
+  the driver display. Alpha, **not yet tried on this car**.
 - **Probe** (0x000000E1, by aerowave) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
   the whole window tree and the shell's modules, read-only, to `dump\` on the stick.
