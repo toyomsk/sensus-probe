@@ -22,11 +22,12 @@ A repository for [SPAppstore](https://github.com/aaayd/SPAppstore), the app inst
   DSK2 read limits on a 3.2 are unmeasured (the tool probes 4/2/1 sectors per read and backs off on its
   own), and it does not check the stick's free space.
 - **IHU NOR Dump** (0x000000E4, by ihu-probe) — read-only NOR-flash dumper for a 3.2. 0.1.0 ran on the
-  car: no NOR-like store exists, so 0.2.0 hunts the way the 3.0 reader (sls13n's nor-reader.dll) does —
-  physical windows through VirtualCopy fingerprinted with the reader's own checks (magic 0xCEB10000,
-  FNV-1a, 8 MiB/0x80 blocks), the `Drivers\BuiltIn\DRF` registry key if present, every probe written to
-  `manifest.txt`; the readable head of DSK0 (first 16384 sectors) is still captured. **The physical scan
-  has not met a real 3.2 yet**; "not found" with the full probe report is a valid, useful result.
+  car: no NOR-like store exists and user-mode VirtualCopy is denied (err 87), so 0.2.1 goes through the
+  car's own **DRF driver** (`DRF1:`, the visit-3 registry key is dumped into `manifest.txt`): opens the
+  device, hunts the 3.0 reader's block IOCTL (0x226448 family) and reads the NOR as 64 KiB blocks into
+  `NOR.NNN` + CRC32. `ActivateDRF=off` by default — the tool never loads a kernel driver on its own. The
+  physical-window fallback and the DSK0-head probe remain. **The DRF path has not met a real 3.2 yet**;
+  "not found" with the full probe report is a valid, useful result.
 
 **Probe 0.2.4, IHU NOR Dump and IHU HDD Dump 0.1.2 have run in a PC simulator only; the dumpers have never touched a car. Use everything at your
 own risk.** Not affiliated with Volvo.
