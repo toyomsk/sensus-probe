@@ -76,13 +76,13 @@
     {
       "id": "0x000000E4",
       "name": "IHU NOR Dump",
-      "version": "0.2.2",
-      "versionCode": 4,
-      "summary": "NOR via the DRF driver (DRF1:/DRF2:, seek+ReadFile; IOCTL fallback only function 0x912), per-device verdicts (ok/partial/failed/not-present), registry dump and DSK0-head probe; 1 MiB parts with CRC32",
+      "version": "0.2.3",
+      "versionCode": 6,
+      "summary": "Read-only NOR dump: every BuiltIn DRF* key dumped raw, DRF0..3/DRF/NRP devices via seek+ReadFile and the 3.0 block IOCTLs, full raw registry dump, 64 KiB physical probes (READWRITE fallback), DSK0-head probe, plus a second button for the eMMC boot partitions (BOOT0/BOOT1/MMCBLK). Changes nothing on the car.",
       "author": "ihu-probe",
-      "url": "packages/0x000000E4-0.2.2.zip",
-      "size": 45031,
-      "sha256": "0df3ef85a355304b9e4330c565da8fa8fa50fd02207fb496e4a6607f3952b0e4",
+      "url": "packages/0x000000E4-0.2.3.zip",
+      "size": 51518,
+      "sha256": "28ff33e5b5d62ef8e0424c6d62d7ba6962dcf9f2091885a8b88b31539201ce78",
       "ihu": [
         "3.2"
       ],
@@ -113,6 +113,16 @@
           "url": "packages/0x000000E4-0.1.0.zip",
           "size": 36569,
           "sha256": "f6f9763ca37685b3a89c15d80e8b32512619fc92d21d2f6c3532432a80a30ba5",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.2.2",
+          "versionCode": 4,
+          "url": "packages/0x000000E4-0.2.2.zip",
+          "size": 45031,
+          "sha256": "0df3ef85a355304b9e4330c565da8fa8fa50fd02207fb496e4a6607f3952b0e4",
           "ihu": [
             "3.2"
           ]
