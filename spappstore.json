@@ -194,6 +194,20 @@
           ]
         }
       ]
+    },
+    {
+      "id": "0x000000E5",
+      "name": "Probe MultiTouch",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Probe MultiTouch: counts fingers the unit delivers at once (MPTA, circles, log)",
+      "author": "aerowave",
+      "url": "packages/0x000000E5-0.1.0.zip",
+      "size": 34038,
+      "sha256": "3c5f87bc6ffcf402b8abf68e1b10a9000de84ab3cf8f9041c18be69bae546133",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
