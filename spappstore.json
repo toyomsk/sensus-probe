@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.15.7-alpha",
-      "versionCode": 31,
-      "summary": "CarPlay receiver: full centre screen, map on the driver display. 0.15.7: after an update the receiver of the old version is stopped, so CarPlay opens again.",
+      "version": "0.15.8-alpha",
+      "versionCode": 32,
+      "summary": "CarPlay receiver: full centre screen, map on the driver display. 0.15.8: smoother two-finger gestures, zoom for the driver display's map, more switches for it, a quicker retry when connecting.",
       "author": "",
-      "url": "packages/0x000000E6-0.15.7-alpha.zip",
-      "size": 458664,
-      "sha256": "67b1f774bf955f4dea0ebb7325174580391abe506755af2613ce8cb38cc01334",
+      "url": "packages/0x000000E6-0.15.8-alpha.zip",
+      "size": 461969,
+      "sha256": "c5d3e42740cc069b35abfa5ecf20dbe4ae3dde23b2fcc3f4e23f2ee4ec6db43e",
       "ihu": [
         "3.2"
       ]
