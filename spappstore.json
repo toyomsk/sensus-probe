@@ -14,18 +14,6 @@
       "sha256": "b1db75b0b5e965b633bcd386a852e515321a10ee185d7fedb33752ed29188556",
       "ihu": [
         "3.2"
-      ],
-      "versions": [
-        {
-          "version": "0.14.0-alpha",
-          "versionCode": 23,
-          "url": "packages/0x000000E6-0.14.0-alpha.zip",
-          "size": 270436,
-          "sha256": "95084af1d5ed7e3c1ba1771d2bc4b78a343896da7ede693b38d9e004c1fa83c3",
-          "ihu": [
-            "3.2"
-          ]
-        }
       ]
     },
     {
