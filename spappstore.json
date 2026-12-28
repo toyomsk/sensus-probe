@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.15.2-alpha",
-      "versionCode": 26,
-      "summary": "CarPlay receiver: full centre screen and a map on the driver display. 0.15.2: less delay, up to 60 pictures a second, night mode, new screens.",
+      "version": "0.15.3-alpha",
+      "versionCode": 27,
+      "summary": "CarPlay receiver: full centre screen and a map on the driver display. 0.15.3: newer pictures in the centre, open doors shown at once, two-finger touch on by default.",
       "author": "",
-      "url": "packages/0x000000E6-0.15.2-alpha.zip",
-      "size": 450039,
-      "sha256": "ada153c30069ce3c4d1c27f60367c7f73632b8f55979f957bca5f1de5460dfed",
+      "url": "packages/0x000000E6-0.15.3-alpha.zip",
+      "size": 450791,
+      "sha256": "bba2d5f0fc8751175a89300d842ffb88f90ecca8c7fddb2ec4c6525f8eac994d",
       "ihu": [
         "3.2"
       ]
