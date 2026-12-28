@@ -5,7 +5,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
-  0.15.0 adds connection progress, new settings and diagnostics screens, car data, driver display tuning and
+  0.15.1 adds connection progress, new settings and diagnostics screens, car data, driver display tuning and
   experimental two-finger touch. Alpha, **not yet tried on this car**.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
