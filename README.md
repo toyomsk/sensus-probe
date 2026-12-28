@@ -5,9 +5,10 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
-  0.15.4: the centre no longer falls behind the phone (0.15.3 could, by seconds) and is drawn sharper, the app connects by
-  itself when it is opened, the driver display's settings can raise the arrow and ask for no arrival time. Alpha: 0.15.3 ran
-  in an S60 (12.3-inch driver display), without music in some runs; **0.15.4 is not yet tried in a car**.
+  0.15.5: the iPhone connects again after it was unplugged (0.15.4 and before could stop asking it). 0.15.4: the centre no
+  longer falls behind the phone and is drawn sharper, the app connects by itself when it is opened, the driver display's
+  settings can raise the arrow and ask for no arrival time. Alpha: 0.15.4 ran briefly in an S60 (12.3-inch driver display);
+  **0.15.5 is not yet tried in a car**.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
   the whole window tree and the shell's modules, read-only, to `dump\` on the stick.
