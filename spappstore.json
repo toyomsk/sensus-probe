@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.15.5-alpha",
-      "versionCode": 29,
-      "summary": "CarPlay receiver: full centre screen, map on the driver display. 0.15.5: connects again after the iPhone was unplugged. Since 0.15.4: no growing delay, sharper picture.",
+      "version": "0.15.6-alpha",
+      "versionCode": 30,
+      "summary": "CarPlay receiver: full centre screen, map on the driver display. 0.15.6: settings open from an icon in CarPlay, centre display settings, the map can be moved up.",
       "author": "",
-      "url": "packages/0x000000E6-0.15.5-alpha.zip",
-      "size": 452844,
-      "sha256": "54c36f5db0f25b80d0b7956914cec04b28d6145897f3d66411ff07dd96b105f8",
+      "url": "packages/0x000000E6-0.15.6-alpha.zip",
+      "size": 458292,
+      "sha256": "01e2ef885051cc4f3ddf27615698007612036a3f1bdea487163100b0e5d36e49",
       "ihu": [
         "3.2"
       ]
