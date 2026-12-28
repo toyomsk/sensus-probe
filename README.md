@@ -5,11 +5,11 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
-  0.15.9: the receiver changes the map's view area once so that Yandex Maps places its arrow higher (Arrow height, Place the arrow now),
-  the centre is drawn without copying (Fast picture, can be turned off), and a centre picture of 814 × 930 is no longer slow. The tall
-  picture and the zoom buttons are gone. 0.15.8: two-finger gestures are smoothed. 0.15.7: after an update the receiver of the old
-  version is stopped.
-  Alpha: 0.15.8 showed its map in an S60 (12.3-inch driver display); **0.15.9 is not yet tried in a car**.
+  0.15.10: on the home screen CarPlay changes to a wide layout and fills the whole tile (Wide in the tile, can be turned off); the iPhone is
+  found again after the car's Bonjour service has restarted; the connection progress starts anew each time; arrival time and turn card
+  change without replugging, the picture sizes with Apply; new defaults. 0.15.9: Arrow height for Yandex Maps, the centre is drawn
+  without copying (Fast picture). 0.15.8: two-finger gestures are smoothed.
+  Alpha: 0.15.9 ran in an S60 (12.3-inch driver display); **0.15.10 is not yet tried in a car**.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
   the whole window tree and the shell's modules, read-only, to `dump\` on the stick.
