@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.15.9-alpha",
-      "versionCode": 33,
-      "summary": "CarPlay on the whole centre screen, a map on the driver display. 0.15.9: the map's arrow is placed higher (Arrow height), the centre is drawn without copies. Alpha.",
+      "version": "0.15.10-alpha",
+      "versionCode": 34,
+      "summary": "CarPlay with a map on the driver display. New: wide CarPlay that fills the tile, reconnects after the car's Bonjour restarts, more settings apply live. Alpha.",
       "author": "",
-      "url": "packages/0x000000E6-0.15.9-alpha.zip",
-      "size": 469159,
-      "sha256": "16c27b2e3e5ed8407a9a0254777086e9a6c84f2cca709c7c5431dabd7923d54f",
+      "url": "packages/0x000000E6-0.15.10-alpha.zip",
+      "size": 471940,
+      "sha256": "7d25ff255972ce50d6e38ab0211186b01e8d973909ffa98a4c65f203050002f5",
       "ihu": [
         "3.2"
       ]
