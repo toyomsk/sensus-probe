@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.18.2-beta",
-      "versionCode": 47,
-      "summary": "CarPlay with a map on the driver display. The map there fades out at the top, and the arrow is placed once more after the map comes. In English and Russian. Beta.",
+      "version": "0.18.3-beta",
+      "versionCode": 48,
+      "summary": "CarPlay with a map on the driver display. Now in the media place of the home screen, so that opening Homebrew or Probe should not close it. In English and Russian. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.18.2-beta.zip",
+      "url": "packages/0x000000E6-0.18.3-beta.zip",
       "size": 374732,
-      "sha256": "23f9b708556ac1ee0159e3cbb687f7575b6043be5ca2ad0ebaf24615feaf9934",
+      "sha256": "1debb4b981bb370fdf19d65d637dff048ede3f37efc05e3304d92cccd0fe20a1",
       "ihu": [
         "3.2"
       ]
