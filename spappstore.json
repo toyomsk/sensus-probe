@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.16.4-beta",
-      "versionCode": 39,
-      "summary": "CarPlay with a map on the driver display. New: the arrow is put in its place by itself when another navigation app shows its map. Beta.",
+      "version": "0.16.5-beta",
+      "versionCode": 40,
+      "summary": "CarPlay with a map on the driver display. New: a trial setting for wireless CarPlay adapters in USB (Diagnostics), off by default. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.16.4-beta.zip",
-      "size": 485528,
-      "sha256": "eeff561cf889a6e7998c4be34515aa798bee44cc5dd3104d7573a18d6da59b90",
+      "url": "packages/0x000000E6-0.16.5-beta.zip",
+      "size": 486351,
+      "sha256": "3c01540f969c7ec57fe62783c2c84785d2fd6339ee6559847f105d71ba67bff4",
       "ihu": [
         "3.2"
       ]
