@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.17.0-beta",
-      "versionCode": 44,
-      "summary": "CarPlay with a map on the driver display. In English and Russian, in the car's language by default. Tries to take a wireless USB adapter over from the car's own CarPlay. Beta.",
+      "version": "0.18.0-beta",
+      "versionCode": 45,
+      "summary": "CarPlay with a map on the driver display. Its pages now look like the car's own: what to do is said in large letters, with one button. In English and Russian. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.17.0-beta.zip",
-      "size": 498488,
-      "sha256": "2d4aaad422e853ee38bd1bc5a746b3b7278f96e6bef86f0f2b497c480d3008df",
+      "url": "packages/0x000000E6-0.18.0-beta.zip",
+      "size": 374361,
+      "sha256": "d21cb31f5b0dd869362a9ec47f4c48a2826b23a1b4b2f00c8014500b19ad1e1c",
       "ihu": [
         "3.2"
       ]
