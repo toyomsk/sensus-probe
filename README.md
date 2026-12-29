@@ -5,6 +5,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  0.17.0: the app's page is in English and Russian, in the car's language by default; another one is chosen in the settings (Language). The other settings of 0.16.8 are kept.
   0.16.8: an adapter that the car's own CarPlay has already taken (it was in USB when the car woke up) should come over without being unplugged: for up to 45 seconds the answers of the car's own CarPlay are held back.
   Tried once after each Connect, never with an iPhone. If it does not come, unplug it and plug it in again as before.
   0.16.7: a wireless CarPlay adapter in USB and an iPhone on the cable are told apart by the receiver itself (Diagnostics → USB adapter: automatic); ways 1, 2 and off
@@ -16,7 +17,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
   Microphone test in Diagnostics records five seconds, plays them back and keeps them for the USB stick. 0.16.1: the bar with CarPlay's
   icons can be put at the bottom or at the driver's side (Icon bar); the map can rest while the centre is behind (Driver map may pause,
   off at first).
-  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; **taking it over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
+  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; **the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
   the driver display is small. Phone calls are not yet tried.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
