@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.16.0-beta",
-      "versionCode": 35,
-      "summary": "CarPlay with a map on the driver display. New: a faster map, the centre and the sound go first, Save to USB sees the stick and says when the report is saved. Beta.",
+      "version": "0.16.1-beta",
+      "versionCode": 36,
+      "summary": "CarPlay with a map on the driver display. New: place of the icon bar, Map + and Map −, the map can rest while the centre is behind, less work for the map. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.16.0-beta.zip",
-      "size": 475631,
-      "sha256": "0ae5dec8c3048d5bb5f5244c6e14633f10a10aa151378c51c217a1833424b205",
+      "url": "packages/0x000000E6-0.16.1-beta.zip",
+      "size": 480399,
+      "sha256": "52316b54f114ad1f3d02a316109b00e40be10dacc964b292f6e0cf26cabd93ed",
       "ihu": [
         "3.2"
       ]
