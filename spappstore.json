@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.16.5-beta",
-      "versionCode": 40,
-      "summary": "CarPlay with a map on the driver display. New: a trial setting for wireless CarPlay adapters in USB (Diagnostics), off by default. Beta.",
+      "version": "0.16.6-beta",
+      "versionCode": 41,
+      "summary": "CarPlay with a map on the driver display. The trial setting for wireless CarPlay adapters in USB (Diagnostics) now also answers on the car's own port; off by default. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.16.5-beta.zip",
-      "size": 486351,
-      "sha256": "3c01540f969c7ec57fe62783c2c84785d2fd6339ee6559847f105d71ba67bff4",
+      "url": "packages/0x000000E6-0.16.6-beta.zip",
+      "size": 488252,
+      "sha256": "c7333373c0ad4c04650e1a9cb10e8cd6ee755eb03ab52a21d6422ae78794d863",
       "ihu": [
         "3.2"
       ]
