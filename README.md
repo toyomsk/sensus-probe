@@ -5,6 +5,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  0.18.1: the map on the driver display begins higher, right under the icons, and should fade out at the top as the car's own map does. The turn card and the arrow should stay where they were; the settings are kept.
   0.18.0: the app's pages look like the car's own. The first page says in large letters what to do now, with one button, Connect or Disconnect (it was Stop). The theme is chosen in the settings; the choice of the buttons'
   colour is gone, the other settings are kept. The car's own CarPlay error should no longer come up while an iPhone on the cable takes long to connect.
   0.17.0: the app's page is in English and Russian, in the car's language by default; another one is chosen in the settings (Language). The other settings of 0.16.8 are kept.
@@ -19,7 +20,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
   Microphone test in Diagnostics records five seconds, plays them back and keeps them for the USB stick. 0.16.1: the bar with CarPlay's
   icons can be put at the bottom or at the driver's side (Icon bar); the map can rest while the centre is behind (Driver map may pause,
   off at first).
-  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; **the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
+  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; **the higher map (0.18.1), the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
   the driver display is small. Phone calls are not yet tried.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
