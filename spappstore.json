@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.16.7-beta",
-      "versionCode": 42,
-      "summary": "CarPlay with a map on the driver display. A wireless USB adapter (centre picture only) is now told from an iPhone by itself. Beta.",
+      "version": "0.16.8-beta",
+      "versionCode": 43,
+      "summary": "CarPlay with a map on the driver display. Tries to take a wireless USB adapter over from the car's own CarPlay. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.16.7-beta.zip",
-      "size": 489102,
-      "sha256": "af8d06c12993a40786bde2ca5d53a4c212b6c40130ef2495a55d56b7d86ae872",
+      "url": "packages/0x000000E6-0.16.8-beta.zip",
+      "size": 490045,
+      "sha256": "942ea87daf51325341aacd5f9e6f3a02285ed9b4c29c30331ec1bcb6e20e9046",
       "ihu": [
         "3.2"
       ]
