@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.16.3-beta",
-      "versionCode": 38,
-      "summary": "CarPlay with a map on the driver display. New: the arrow is put in its place again after another navigation app, Map + and Map − for its scale if the app obeys. Beta.",
+      "version": "0.16.4-beta",
+      "versionCode": 39,
+      "summary": "CarPlay with a map on the driver display. New: the arrow is put in its place by itself when another navigation app shows its map. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.16.3-beta.zip",
-      "size": 484952,
-      "sha256": "3d0ba9c71734a7f64d344a3b26db7b43c74cd3f15329e293cf5d002d283c7021",
+      "url": "packages/0x000000E6-0.16.4-beta.zip",
+      "size": 485528,
+      "sha256": "eeff561cf889a6e7998c4be34515aa798bee44cc5dd3104d7573a18d6da59b90",
       "ihu": [
         "3.2"
       ]
