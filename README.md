@@ -5,12 +5,12 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
-  0.16.1: the bar with CarPlay's icons can be put at the bottom or at the driver's side (Icon bar); Map + and Map − for the scale on the
-  driver display; the map there can rest while the centre is behind (Driver map may pause, off at first); less work for the map. 0.16.0:
-  the map is drawn with the processor's vector unit when the car finds that faster; the centre and the sound go before it; Save to USB
-  sees the stick, shows "Saving" and tells the result in a notice, also before the first Connect.
-  Beta: 0.15.10 ran in an S60 (12.3-inch driver display); **what is new in 0.16.0 and 0.16.1 is not yet tried in a car**. Known: voice
-  input did not hear the driver in 0.15.10.
+  0.16.2: after the cable was out the iPhone is called again until it comes; Microphone test in Diagnostics records five seconds, plays
+  them back and keeps them for the USB stick; Map + and Map − are gone, Yandex Maps did not obey them. 0.16.1: the bar with CarPlay's
+  icons can be put at the bottom or at the driver's side (Icon bar); the map can rest while the centre is behind (Driver map may pause,
+  off at first). 0.16.0: a faster map; Save to USB sees the stick and tells the result.
+  Beta: 0.16.1 ran in an S60 (12.3-inch driver display), the faster map is confirmed there; **what is new in 0.16.2 is not yet tried in
+  a car**. Known: voice input does not hear the driver, the cause is still looked for.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
   the whole window tree and the shell's modules, read-only, to `dump\` on the stick.

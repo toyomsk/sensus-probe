@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.16.1-beta",
-      "versionCode": 36,
-      "summary": "CarPlay with a map on the driver display. New: place of the icon bar, Map + and Map −, the map can rest while the centre is behind, less work for the map. Beta.",
+      "version": "0.16.2-beta",
+      "versionCode": 37,
+      "summary": "CarPlay with a map on the driver display. New: after the cable was out the iPhone is called again until it comes, a microphone test in Diagnostics. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.16.1-beta.zip",
-      "size": 480399,
-      "sha256": "52316b54f114ad1f3d02a316109b00e40be10dacc964b292f6e0cf26cabd93ed",
+      "url": "packages/0x000000E6-0.16.2-beta.zip",
+      "size": 483588,
+      "sha256": "4dea7937f709531d4ad54c0b5e0b65f7fa5f44c078f6a5341b471b87a632cfa5",
       "ihu": [
         "3.2"
       ]
