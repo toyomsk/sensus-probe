@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.15.10-alpha",
-      "versionCode": 34,
-      "summary": "CarPlay with a map on the driver display. New: wide CarPlay that fills the tile, reconnects after the car's Bonjour restarts, more settings apply live. Alpha.",
+      "version": "0.16.0-beta",
+      "versionCode": 35,
+      "summary": "CarPlay with a map on the driver display. New: a faster map, the centre and the sound go first, Save to USB sees the stick and says when the report is saved. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.15.10-alpha.zip",
-      "size": 471940,
-      "sha256": "7d25ff255972ce50d6e38ab0211186b01e8d973909ffa98a4c65f203050002f5",
+      "url": "packages/0x000000E6-0.16.0-beta.zip",
+      "size": 475631,
+      "sha256": "0ae5dec8c3048d5bb5f5244c6e14633f10a10aa151378c51c217a1833424b205",
       "ihu": [
         "3.2"
       ]
