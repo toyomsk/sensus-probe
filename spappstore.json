@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.18.1-beta",
-      "versionCode": 46,
-      "summary": "CarPlay with a map on the driver display. The map there now begins higher, right under the icons, and is meant to fade out at the top. In English and Russian. Beta.",
+      "version": "0.18.2-beta",
+      "versionCode": 47,
+      "summary": "CarPlay with a map on the driver display. The map there fades out at the top, and the arrow is placed once more after the map comes. In English and Russian. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.18.1-beta.zip",
-      "size": 374358,
-      "sha256": "b30c1c9ebb32dced28c2634b69a0f86da43e0087d35fb6a8590175e4c8de6639",
+      "url": "packages/0x000000E6-0.18.2-beta.zip",
+      "size": 374732,
+      "sha256": "23f9b708556ac1ee0159e3cbb687f7575b6043be5ca2ad0ebaf24615feaf9934",
       "ihu": [
         "3.2"
       ]
