@@ -5,6 +5,9 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  **0.19.0-beta** adds an optional mode for a wired iPhone. The car handles the connection, sound and calls. CarPlay Wide shows the full centre picture and driver map.
+  This mode runs code in the car's CarPlay process and has not been tested in a car. Try it only while parked. Disconnect in the app, then open Diagnostics and switch “CarPlay: our receiver” to “CarPlay: through the car” before plugging in the iPhone.
+  The default receiver also tries to prevent the car's CarPlay error when a wired iPhone connects.
   0.18.5: when a route begins in Yandex Maps, its turn card on the driver display should no longer slip up and be cut off; the arrow is put in its place about 4 seconds after the route begins, the map jumps once for that.
   The app stands in the place for other apps again, as before 0.18.3, so opening Homebrew or Probe closes it.
   0.18.3: the app stands in the media place of the home screen instead of the one for other apps. Each place keeps one app, so opening Homebrew or Probe closed CarPlay Wide; now it should stay open. The radio or another
@@ -27,7 +30,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
   icons can be put at the bottom or at the driver's side (Icon bar); the map can rest while the centre is behind (Driver map may pause,
   off at first).
   Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; 0.18.2 was driven with in the S60; **the turn card (0.18.5), the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
-  the driver display is small. Phone calls are not yet tried.
+  the driver display is small.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
   the whole window tree and the shell's modules, read-only, to `dump\` on the stick.
