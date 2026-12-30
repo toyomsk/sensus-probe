@@ -5,6 +5,8 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  **0.22.0-beta** puts the driver map’s card area by itself: 144 lines without a route, 96 while the iPhone guides, and back after the route ends. Turn off “Place the arrow by itself” for manual heights. In through-car mode the slider always decides.
+  Through the car, the centre asks for the full 748×856 picture again: the written size is checked, one early retry after 3.1 s without parameters, and a message tells when the picture stays small. Logging covers the cluster layer, centre timeouts and session begin. This build has not been tested in a car.
   **0.21.0-beta** keeps the driver map’s requested card bounds consistent after reconnecting. At arrow height 96, the arrival card can use the full visible height below the shaded edge. Tap Apply when offered after moving the map or changing its bounds.
   The receiver retries missing or stalled map video and keeps logs for up to 20 starts. The optional through-car mode uses Windows CE events to address a startup failure. This build has not been tested in a car.
   **0.20.0-beta** decides the wireless USB adapter's map by the stream 111 itself: everybody is answered as an iPhone, the map is asked for as usual, an adapter that gives no stream 111 works on without the map after about 20 seconds, and one that gives it later has the map back in the same session. The answer no longer goes by the altScreen feature.
