@@ -5,6 +5,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  **0.20.0-beta** decides the wireless USB adapter's map by the stream 111 itself: everybody is answered as an iPhone, the map is asked for as usual, an adapter that gives no stream 111 works on without the map after about 20 seconds, and one that gives it later has the map back in the same session. The answer no longer goes by the altScreen feature.
   **0.19.0-beta** adds an optional mode for a wired iPhone. The car handles the connection, sound and calls. CarPlay Wide shows the full centre picture and driver map.
   This mode runs code in the car's CarPlay process and has not been tested in a car. Try it only while parked. Disconnect in the app, then open Diagnostics and switch “CarPlay: our receiver” to “CarPlay: through the car” before plugging in the iPhone.
   The default receiver also tries to prevent the car's CarPlay error when a wired iPhone connects.
@@ -29,7 +30,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
   Microphone test in Diagnostics records five seconds, plays them back and keeps them for the USB stick. 0.16.1: the bar with CarPlay's
   icons can be put at the bottom or at the driver's side (Icon bar); the map can rest while the centre is behind (Driver map may pause,
   off at first).
-  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; 0.18.2 was driven with in the S60; **the turn card (0.18.5), the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
+  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; 0.18.2 was driven with in the S60; **the turn card (0.18.5), the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8), the mode through the car (0.19.0), the adapter's map by the stream 111 (0.20.0) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
   the driver display is small.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
