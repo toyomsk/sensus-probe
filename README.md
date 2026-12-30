@@ -5,6 +5,8 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  0.18.5: when a route begins in Yandex Maps, its turn card on the driver display should no longer slip up and be cut off; the arrow is put in its place about 4 seconds after the route begins, the map jumps once for that.
+  The app stands in the place for other apps again, as before 0.18.3, so opening Homebrew or Probe closes it.
   0.18.3: the app stands in the media place of the home screen instead of the one for other apps. Each place keeps one app, so opening Homebrew or Probe closed CarPlay Wide; now it should stay open. The radio or another
   media app may still close it. If the tile has not moved after the update, restart the unit.
   0.18.2: the map on the driver display fades out at the top by itself; in 0.18.1 it began higher, but ended sharply there. New defaults for the driver display (top line 40, bottom line 416, moved up by 28); settings that were
@@ -24,7 +26,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
   Microphone test in Diagnostics records five seconds, plays them back and keeps them for the USB stick. 0.16.1: the bar with CarPlay's
   icons can be put at the bottom or at the driver's side (Icon bar); the map can rest while the centre is behind (Driver map may pause,
   off at first).
-  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; in 0.18.1 the higher map was seen in the S60; **the media place (0.18.3), the fading top and the second placing of the arrow (0.18.2), the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
+  Beta: 0.16.3 ran in an S60 (12.3-inch driver display); in 0.16.6 a wireless USB adapter (`wirelessdongle_9203`) gave the centre picture and sound, and in 0.16.7 it was told from an iPhone by itself; 0.18.2 was driven with in the S60; **the turn card (0.18.5), the new look and the CarPlay error (0.18.0), the languages (0.17.0), taking the adapter over from the car's own CarPlay (0.16.8) and some of what is new since 0.16.4 are not yet tried in a car**. Known: the scale of 2GIS on
   the driver display is small. Phone calls are not yet tried.
 - **Probe** (0x000000E1) — a car test set: screen, FPS and touch, a system report, a read-only
   OBD probe of a Wi-Fi ELM327 dongle, file listing/copying to a USB stick, and (0.2.3) **CarPlay dump**:
