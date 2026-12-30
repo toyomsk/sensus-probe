@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.19.0-beta",
-      "versionCode": 51,
-      "summary": "Full centre screen and driver map. Optional wired mode through the car's CarPlay for sound and calls. Untested in a car. Try while parked.",
+      "version": "0.20.0-beta",
+      "versionCode": 52,
+      "summary": "",
       "author": "",
-      "url": "packages/0x000000E6-0.19.0-beta.zip",
-      "size": 401301,
-      "sha256": "e89076bb129f50802de7401f66e945b042e830639fbf4ae11b32baa545dbd6b6",
+      "url": "packages/0x000000E6-0.20.0-beta.zip",
+      "size": 401606,
+      "sha256": "85a8ba6ab4af99215a9a4bc0429ce2e36b625371f276a3c9ecce8ba40116859f",
       "ihu": [
         "3.2"
       ]
