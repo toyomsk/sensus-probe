@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.18.5-beta",
-      "versionCode": 50,
-      "summary": "CarPlay with a map on the driver display. Yandex's turn card should stay in its place when a route begins. In English and Russian. Beta.",
+      "version": "0.19.0-beta",
+      "versionCode": 51,
+      "summary": "Full centre screen and driver map. Optional wired mode through the car's CarPlay for sound and calls. Untested in a car. Try while parked.",
       "author": "",
-      "url": "packages/0x000000E6-0.18.5-beta.zip",
-      "size": 374601,
-      "sha256": "5aa4dcdd030915a1a6dae9e93509140e649c3366a8bddfb253e18a0829f88125",
+      "url": "packages/0x000000E6-0.19.0-beta.zip",
+      "size": 401301,
+      "sha256": "e89076bb129f50802de7401f66e945b042e830639fbf4ae11b32baa545dbd6b6",
       "ihu": [
         "3.2"
       ]
