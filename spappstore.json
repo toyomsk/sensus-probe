@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.18.3-beta",
-      "versionCode": 48,
-      "summary": "CarPlay with a map on the driver display. Now in the media place of the home screen, so that opening Homebrew or Probe should not close it. In English and Russian. Beta.",
+      "version": "0.18.5-beta",
+      "versionCode": 50,
+      "summary": "CarPlay with a map on the driver display. Yandex's turn card should stay in its place when a route begins. In English and Russian. Beta.",
       "author": "",
-      "url": "packages/0x000000E6-0.18.3-beta.zip",
-      "size": 374732,
-      "sha256": "1debb4b981bb370fdf19d65d637dff048ede3f37efc05e3304d92cccd0fe20a1",
+      "url": "packages/0x000000E6-0.18.5-beta.zip",
+      "size": 374601,
+      "sha256": "5aa4dcdd030915a1a6dae9e93509140e649c3366a8bddfb253e18a0829f88125",
       "ihu": [
         "3.2"
       ]
