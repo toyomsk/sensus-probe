@@ -5,6 +5,8 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  **0.23.0-beta** adds CarPlay without a cable or an adapter: Settings → Wireless CarPlay, off by default. The iPhone comes over the car's own hotspot, and the car has no internet meanwhile. After Disconnect the app puts the car's Wi-Fi and source of the internet back; wait until it says so, and note both down before the first try.
+  Try it only while parked, and switch it off afterwards: with Auto-connect on, the app would begin it by itself the next time it is opened. The driver map also cleans itself, sound comes back after another source has taken it, and the logs tell more. This build has not been tested in a car.
   **0.22.1-beta** answers Disconnect at once: the button switches to "Disconnecting" and locks while the receiver ends the session, the status line and the tile follow.
   **0.22.0-beta** puts the driver map’s card area by itself: 144 lines without a route, 96 while the iPhone guides, and back after the route ends. Turn off “Place the arrow by itself” for manual heights. In through-car mode the slider always decides.
   Through the car, the centre asks for the full 748×856 picture again: the written size is checked, one early retry after 3.1 s without parameters, and a message tells when the picture stays small. Logging covers the cluster layer, centre timeouts and session begin. This build has not been tested in a car.
