@@ -232,6 +232,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x000000EA",
+      "name": "Wide Probe",
+      "version": "0.1.4",
+      "versionCode": 4,
+      "summary": "VIN check, test build",
+      "author": "",
+      "url": "packages/0x000000EA-0.1.4.zip",
+      "size": 64877,
+      "sha256": "db6465acb717cfb6e98c0b7cab7fc5eb50adfa882538f4a8f153a726c70e56ea",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
