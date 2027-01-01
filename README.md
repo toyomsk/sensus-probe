@@ -5,6 +5,7 @@ A repository of apps for SPAppstore, the app installer for the Volvo Sensus head
 ## Apps
 
 - **CarPlay Wide** (0x000000E6) — a CarPlay receiver: full centre screen and a map on the driver display.
+  **0.24.4-beta** takes “Start with the car” out of Settings: with it on, the radio restarted twice in a row in a car; why is not known. Where it was on, this version switches it off when the app is first opened. On 0.24.0 to 0.24.3, switch it off yourself before the update. Nothing else has changed since 0.24.3. This build has not been tested in a car.
   **0.24.3-beta**: with Wireless CarPlay on, 0.24.2 reached the first wireless session in a car, but the picture went away after about two seconds; why is not known. This version looks for the iPhone's clock at once, leaves the network alone for the first ten seconds, and calls the iPhone again after a short session, up to three times. Not tried in a car yet: only while parked, and switch Wireless CarPlay off afterwards.
   **0.24.2-beta**: with Wireless CarPlay on, the radio answers the iPhone's own internet check and calls it again if it does not come. Give it at least three minutes.
   **0.24.1-beta**: with Wireless CarPlay on, the car now calls the iPhone itself. The iPhone has to be connected to the car over Bluetooth as an ordinary phone, and a phone that Wide has not kept yet is called only when the radio's Bluetooth library already knows it. In 0.24.0 both wireless tries stopped at Bluetooth.
