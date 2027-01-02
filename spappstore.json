@@ -5,13 +5,13 @@
     {
       "id": "0x000000E6",
       "name": "CarPlay Wide",
-      "version": "0.24.7-beta",
-      "versionCode": 64,
+      "version": "0.24.8-beta",
+      "versionCode": 65,
       "summary": "",
       "author": "",
-      "url": "packages/0x000000E6-0.24.7-beta.zip",
-      "size": 693717,
-      "sha256": "1c88418e179982d85db192be99f5967b29966e180a91c7715f37c21774d5ba23",
+      "url": "packages/0x000000E6-0.24.8-beta.zip",
+      "size": 699393,
+      "sha256": "c47e0b4fb75ad2da5d443c4106c60484c5c712604f55831f1aa73fbffc703835",
       "ihu": [
         "3.2"
       ]
